@@ -4,6 +4,7 @@
 
 # Virtual environments
 .venv/
+.venv311/
 venv/
 env/
 ENV/
@@ -33,3 +34,11 @@ Thumbs.db
 
 # Temporary Git metadata
 .gitmeta-temp/
+.venv/
+__pycache__/
+.pytest_cache/
+artifacts/models/*.pkl
+artifacts/experiments/*.json
+artifacts/reports/
+artifacts/results/*.json
+dataset/cache/
